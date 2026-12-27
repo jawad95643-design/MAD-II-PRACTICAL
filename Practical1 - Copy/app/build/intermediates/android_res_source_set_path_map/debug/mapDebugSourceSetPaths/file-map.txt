@@ -1,8 +1,0 @@
-com.example.practical1madii.app-pngs-0 C:\Users\Administrator\AndroidStudioProjects\Practical1MADII\app\build\generated\res\pngs\debug
-com.example.practical1madii.app-updated_navigation_xml-1 C:\Users\Administrator\AndroidStudioProjects\Practical1MADII\app\build\generated\updated_navigation_xml\debug
-com.example.practical1madii.app-packageDebugResources-2 C:\Users\Administrator\AndroidStudioProjects\Practical1MADII\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.practical1madii.app-packageDebugResources-3 C:\Users\Administrator\AndroidStudioProjects\Practical1MADII\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.practical1madii.app-debug-4 C:\Users\Administrator\AndroidStudioProjects\Practical1MADII\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.example.practical1madii.app-debug-5 C:\Users\Administrator\AndroidStudioProjects\Practical1MADII\app\src\debug\res
-com.example.practical1madii.app-main-6 C:\Users\Administrator\AndroidStudioProjects\Practical1MADII\app\src\main\res
-gradleHome-0 C:\Users\Administrator\.gradle
